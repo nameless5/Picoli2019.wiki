@@ -1,4 +1,5 @@
 Comportamiento del boton "Pasar periodo":
+
 -Mira cuanto se ha producido
 -Paga el sueldo a los empleados(no demandantes)
 -Cobra impuestos a los trabajadores
